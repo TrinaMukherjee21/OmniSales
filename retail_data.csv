@@ -1,0 +1,301 @@
+CustomerID,Gender,Product,Category,PaymentMode,Price,Rating,TransactionDate
+1032,Female,Cereal,Grains,Cash,35.57,5,2025-02-22
+1030,Female,Cereal,Grains,Net Banking,13.5,1,2025-01-10
+1041,Other,Coffee,Beverage,Credit Card,32.71,5,2025-02-21
+1012,Female,Eggs,Dairy,Cash,40.46,3,2025-02-20
+1003,Male,Cereal,Grains,Net Banking,22.38,1,2025-02-05
+1023,Female,Eggs,Dairy,UPI,23.33,2,2025-02-26
+1004,Other,Sugar,Pantry,Cash,34.21,1,2025-01-27
+1040,Other,Bread,Bakery,UPI,39.14,4,2025-02-06
+1022,Other,Sugar,Pantry,Credit Card,49.69,1,2025-01-03
+1041,Male,Eggs,Dairy,UPI,38.11,2,2025-02-18
+1028,Male,Sugar,Pantry,Credit Card,40.57,3,2025-01-01
+1020,Female,Sugar,Pantry,Cash,29.62,2,2025-02-26
+1027,Other,Milk,Dairy,UPI,21.03,2,2025-01-16
+1024,Male,Cereal,Grains,Credit Card,4.33,4,2025-01-06
+1009,Male,Sugar,Pantry,Cash,37.36,5,2025-02-14
+1032,Female,Eggs,Dairy,Credit Card,34.46,5,2025-01-14
+1024,Other,Sugar,Pantry,Net Banking,28.65,3,2025-01-26
+1026,Female,Milk,Dairy,UPI,15.9,1,2025-01-05
+1017,Male,Cereal,Grains,Net Banking,35.67,4,2025-01-01
+1045,Female,Butter,Dairy,Cash,36.08,3,2025-03-02
+1008,Male,Coffee,Beverage,Cash,2.39,2,2025-01-27
+1004,Female,Butter,Dairy,UPI,24.36,5,2025-01-04
+1050,Other,Sugar,Pantry,Net Banking,5.11,3,2025-03-02
+1035,Male,Coffee,Beverage,Net Banking,3.36,3,2025-01-28
+1023,Female,Butter,Dairy,Cash,20.21,5,2025-02-17
+1004,Female,Butter,Dairy,UPI,8.84,2,2025-01-24
+1012,Male,Milk,Dairy,Net Banking,33.38,1,2025-02-23
+1044,Male,Eggs,Dairy,Cash,38.56,3,2025-01-09
+1015,Other,Milk,Dairy,Credit Card,18.56,4,2025-01-14
+1041,Female,Butter,Dairy,Credit Card,25.72,2,2025-02-12
+1045,Male,Milk,Dairy,UPI,7.23,2,2025-01-31
+1029,Female,Cereal,Grains,Credit Card,20.77,3,2025-01-07
+1048,Male,Sugar,Pantry,Cash,18.39,5,2025-03-02
+1010,Male,Coffee,Beverage,Net Banking,11.46,2,2025-02-18
+1016,Other,Sugar,Pantry,Cash,48.41,1,2025-01-06
+1002,Other,Bread,Bakery,UPI,32.83,3,2025-01-22
+1021,Female,Milk,Dairy,Credit Card,19.22,5,2025-02-12
+1007,Female,Cereal,Grains,Net Banking,5.8,5,2025-01-17
+1007,Male,Milk,Dairy,UPI,23.7,1,2025-02-24
+1022,Other,Milk,Dairy,UPI,31.7,4,2025-02-13
+1025,Other,Coffee,Beverage,Credit Card,19.91,3,2025-01-16
+1013,Other,Milk,Dairy,Credit Card,25.21,2,2025-02-22
+1046,Male,Coffee,Beverage,Cash,31.28,5,2025-01-28
+1014,Male,Eggs,Dairy,Net Banking,22.23,2,2025-01-19
+1038,Other,Eggs,Dairy,Cash,48.13,2,2025-01-31
+1009,Other,Bread,Bakery,Cash,27.38,3,2025-01-15
+1038,Other,Milk,Dairy,UPI,33.12,4,2025-01-25
+1017,Female,Eggs,Dairy,Net Banking,3.95,3,2025-02-04
+1013,Female,Coffee,Beverage,Net Banking,32.77,5,2025-01-31
+1011,Male,Milk,Dairy,Credit Card,24.0,4,2025-02-07
+1026,Female,Butter,Dairy,Net Banking,28.65,4,2025-02-09
+1042,Male,Cereal,Grains,Cash,13.26,5,2025-02-25
+1016,Male,Milk,Dairy,Net Banking,26.68,5,2025-01-22
+1002,Other,Bread,Bakery,Credit Card,9.47,3,2025-01-26
+1005,Other,Eggs,Dairy,Net Banking,44.78,2,2025-02-05
+1037,Male,Cereal,Grains,Net Banking,27.6,5,2025-02-24
+1018,Other,Bread,Bakery,Credit Card,10.0,5,2025-01-19
+1044,Other,Bread,Bakery,UPI,31.95,2,2025-01-13
+1028,Female,Cereal,Grains,Cash,7.2,4,2025-01-11
+1001,Male,Coffee,Beverage,UPI,49.47,4,2025-02-05
+1025,Other,Cereal,Grains,Net Banking,42.95,5,2025-02-23
+1038,Female,Eggs,Dairy,Credit Card,36.7,5,2025-01-21
+1027,Male,Coffee,Beverage,Cash,44.08,5,2025-01-30
+1027,Other,Cereal,Grains,Cash,41.79,5,2025-02-17
+1019,Other,Coffee,Beverage,Credit Card,42.32,4,2025-02-27
+1002,Male,Milk,Dairy,Credit Card,13.26,1,2025-02-05
+1029,Female,Cereal,Grains,Credit Card,45.21,5,2025-01-23
+1050,Other,Milk,Dairy,Net Banking,47.32,5,2025-02-06
+1050,Female,Butter,Dairy,Cash,12.04,4,2025-01-14
+1046,Other,Bread,Bakery,Cash,31.26,1,2025-02-27
+1026,Other,Cereal,Grains,Cash,26.92,4,2025-02-07
+1001,Male,Cereal,Grains,Credit Card,16.0,3,2025-01-22
+1040,Other,Sugar,Pantry,Credit Card,5.12,5,2025-01-07
+1036,Other,Coffee,Beverage,Cash,29.84,5,2025-01-31
+1010,Male,Cereal,Grains,Credit Card,43.51,2,2025-02-07
+1003,Other,Bread,Bakery,Cash,39.98,2,2025-02-01
+1030,Male,Sugar,Pantry,Net Banking,9.72,5,2025-02-28
+1008,Other,Bread,Bakery,Credit Card,38.8,4,2025-01-15
+1032,Female,Milk,Dairy,UPI,29.59,5,2025-02-04
+1006,Male,Coffee,Beverage,UPI,2.64,1,2025-02-28
+1028,Other,Milk,Dairy,Credit Card,44.46,1,2025-02-02
+1006,Other,Milk,Dairy,Credit Card,32.95,3,2025-02-24
+1037,Male,Butter,Dairy,Net Banking,3.41,3,2025-02-26
+1032,Female,Cereal,Grains,Cash,29.02,3,2025-03-01
+1039,Male,Milk,Dairy,Cash,42.36,3,2025-02-21
+1047,Other,Butter,Dairy,UPI,35.63,5,2025-01-19
+1031,Female,Butter,Dairy,UPI,4.25,4,2025-01-13
+1041,Female,Milk,Dairy,UPI,38.59,4,2025-02-28
+1020,Female,Eggs,Dairy,Credit Card,5.62,4,2025-01-19
+1050,Male,Sugar,Pantry,Cash,3.0,3,2025-02-20
+1049,Male,Sugar,Pantry,Net Banking,48.14,4,2025-01-15
+1024,Female,Butter,Dairy,UPI,34.85,1,2025-01-09
+1026,Male,Eggs,Dairy,Net Banking,39.14,4,2025-03-02
+1004,Other,Milk,Dairy,Cash,27.87,1,2025-02-13
+1003,Male,Sugar,Pantry,Cash,19.43,4,2025-03-02
+1032,Female,Milk,Dairy,Net Banking,43.07,2,2025-02-13
+1015,Other,Butter,Dairy,Credit Card,17.05,4,2025-02-11
+1039,Male,Sugar,Pantry,UPI,47.36,4,2025-02-04
+1023,Female,Milk,Dairy,Credit Card,11.42,4,2025-01-25
+1009,Male,Eggs,Dairy,UPI,5.54,2,2025-02-02
+1044,Female,Cereal,Grains,Cash,49.26,2,2025-02-19
+1017,Male,Coffee,Beverage,Cash,6.21,3,2025-01-22
+1033,Female,Sugar,Pantry,UPI,7.89,5,2025-01-23
+1048,Other,Cereal,Grains,UPI,27.83,4,2025-01-13
+1035,Female,Cereal,Grains,Net Banking,17.4,3,2025-02-12
+1029,Male,Sugar,Pantry,Cash,42.27,5,2025-02-13
+1042,Male,Bread,Bakery,UPI,11.55,2,2025-02-21
+1023,Male,Bread,Bakery,Net Banking,28.16,3,2025-01-26
+1034,Other,Butter,Dairy,Net Banking,15.29,1,2025-01-30
+1033,Other,Milk,Dairy,Net Banking,46.57,5,2025-02-23
+1036,Other,Sugar,Pantry,Net Banking,8.43,3,2025-02-10
+1013,Other,Sugar,Pantry,UPI,3.47,3,2025-02-16
+1020,Male,Coffee,Beverage,Credit Card,14.14,2,2025-02-24
+1043,Male,Bread,Bakery,Credit Card,43.68,2,2025-02-04
+1014,Female,Coffee,Beverage,Cash,30.74,4,2025-01-06
+1009,Male,Eggs,Dairy,UPI,48.64,4,2025-02-28
+1004,Female,Butter,Dairy,Credit Card,13.35,5,2025-01-28
+1025,Female,Cereal,Grains,Net Banking,7.57,2,2025-02-11
+1030,Female,Butter,Dairy,Credit Card,7.7,4,2025-02-21
+1040,Other,Coffee,Beverage,UPI,17.57,1,2025-01-12
+1034,Male,Eggs,Dairy,Credit Card,9.32,3,2025-02-24
+1032,Other,Coffee,Beverage,Cash,21.6,1,2025-02-12
+1047,Male,Cereal,Grains,Cash,43.45,5,2025-02-13
+1036,Other,Milk,Dairy,UPI,44.25,2,2025-01-25
+1017,Other,Eggs,Dairy,Net Banking,15.09,3,2025-01-06
+1015,Female,Milk,Dairy,Credit Card,6.21,1,2025-02-13
+1026,Male,Milk,Dairy,Credit Card,49.29,4,2025-02-27
+1010,Other,Coffee,Beverage,Net Banking,38.59,5,2025-01-10
+1047,Female,Coffee,Beverage,Credit Card,23.3,3,2025-01-30
+1011,Male,Butter,Dairy,Credit Card,22.69,4,2025-02-20
+1020,Other,Eggs,Dairy,Net Banking,19.36,2,2025-01-18
+1019,Other,Bread,Bakery,Credit Card,27.73,3,2025-01-25
+1050,Other,Eggs,Dairy,Cash,14.3,1,2025-01-26
+1016,Other,Cereal,Grains,Credit Card,11.08,3,2025-01-23
+1009,Male,Milk,Dairy,Net Banking,42.71,5,2025-02-07
+1050,Female,Coffee,Beverage,Cash,14.79,4,2025-01-08
+1014,Female,Cereal,Grains,UPI,41.69,1,2025-02-16
+1028,Other,Eggs,Dairy,Credit Card,21.59,2,2025-01-08
+1039,Other,Coffee,Beverage,Net Banking,23.52,3,2025-01-18
+1023,Female,Coffee,Beverage,UPI,33.97,3,2025-02-21
+1046,Other,Milk,Dairy,Net Banking,38.12,1,2025-02-18
+1002,Other,Butter,Dairy,UPI,11.98,1,2025-01-13
+1013,Other,Milk,Dairy,Credit Card,49.51,2,2025-03-02
+1016,Other,Eggs,Dairy,Credit Card,34.21,5,2025-02-25
+1022,Male,Butter,Dairy,UPI,16.38,4,2025-01-18
+1044,Female,Butter,Dairy,UPI,10.44,1,2025-01-17
+1017,Female,Cereal,Grains,UPI,41.66,3,2025-01-23
+1020,Female,Milk,Dairy,UPI,38.49,1,2025-02-17
+1001,Male,Butter,Dairy,Net Banking,14.81,4,2025-02-17
+1022,Male,Sugar,Pantry,Net Banking,38.31,5,2025-01-08
+1043,Male,Sugar,Pantry,Cash,39.21,2,2025-02-20
+1025,Female,Butter,Dairy,Net Banking,6.53,5,2025-02-22
+1025,Other,Cereal,Grains,UPI,3.04,2,2025-01-03
+1027,Female,Coffee,Beverage,Cash,45.04,4,2025-01-30
+1010,Female,Milk,Dairy,Net Banking,5.91,1,2025-01-19
+1046,Male,Bread,Bakery,Credit Card,25.14,4,2025-01-05
+1029,Male,Cereal,Grains,Credit Card,36.13,4,2025-02-25
+1011,Female,Cereal,Grains,Credit Card,16.04,2,2025-02-04
+1039,Female,Cereal,Grains,Cash,2.1,3,2025-01-20
+1001,Female,Cereal,Grains,Credit Card,32.93,1,2025-01-31
+1037,Male,Coffee,Beverage,UPI,37.82,4,2025-01-11
+1039,Male,Milk,Dairy,Net Banking,4.99,1,2025-02-26
+1036,Other,Bread,Bakery,UPI,29.56,3,2025-01-10
+1019,Other,Milk,Dairy,UPI,44.67,3,2025-02-26
+1006,Female,Butter,Dairy,Net Banking,30.89,3,2025-01-05
+1017,Male,Milk,Dairy,Cash,3.47,1,2025-02-11
+1039,Other,Coffee,Beverage,Credit Card,9.18,2,2025-02-25
+1001,Female,Milk,Dairy,UPI,26.99,5,2025-02-22
+1044,Other,Bread,Bakery,Credit Card,13.36,1,2025-01-16
+1014,Female,Cereal,Grains,Cash,26.4,3,2025-02-16
+1025,Male,Milk,Dairy,Credit Card,19.86,3,2025-02-03
+1022,Female,Milk,Dairy,Cash,31.69,4,2025-01-11
+1004,Female,Butter,Dairy,Credit Card,44.68,1,2025-01-24
+1038,Other,Bread,Bakery,Net Banking,10.95,4,2025-02-02
+1019,Female,Sugar,Pantry,Cash,9.95,3,2025-02-14
+1010,Other,Coffee,Beverage,UPI,39.44,5,2025-02-16
+1028,Female,Eggs,Dairy,Cash,12.57,2,2025-03-02
+1006,Other,Bread,Bakery,UPI,18.57,1,2025-01-25
+1008,Male,Milk,Dairy,Credit Card,43.5,2,2025-02-17
+1045,Male,Butter,Dairy,Net Banking,48.14,5,2025-01-09
+1022,Female,Butter,Dairy,Net Banking,27.51,1,2025-02-25
+1041,Other,Cereal,Grains,Net Banking,14.03,5,2025-02-23
+1036,Male,Milk,Dairy,Credit Card,21.72,5,2025-01-10
+1020,Female,Cereal,Grains,Cash,47.8,1,2025-01-18
+1004,Female,Bread,Bakery,Net Banking,16.63,2,2025-02-11
+1004,Female,Coffee,Beverage,UPI,14.86,5,2025-01-08
+1043,Other,Butter,Dairy,Credit Card,9.08,4,2025-01-15
+1024,Male,Sugar,Pantry,Credit Card,25.19,2,2025-01-02
+1004,Other,Sugar,Pantry,Net Banking,7.6,5,2025-01-03
+1023,Other,Bread,Bakery,UPI,32.32,3,2025-01-01
+1028,Other,Sugar,Pantry,Net Banking,42.62,5,2025-01-31
+1043,Other,Eggs,Dairy,Net Banking,2.86,5,2025-03-01
+1001,Female,Sugar,Pantry,Credit Card,45.14,4,2025-02-03
+1037,Male,Eggs,Dairy,UPI,22.12,2,2025-01-03
+1045,Other,Butter,Dairy,Credit Card,43.86,3,2025-01-27
+1023,Male,Butter,Dairy,UPI,33.43,5,2025-03-01
+1028,Female,Eggs,Dairy,UPI,12.53,5,2025-01-23
+1019,Other,Eggs,Dairy,Cash,17.11,3,2025-01-30
+1041,Male,Cereal,Grains,Cash,2.13,3,2025-01-13
+1020,Other,Eggs,Dairy,UPI,44.34,2,2025-01-08
+1009,Other,Milk,Dairy,UPI,4.97,5,2025-02-08
+1027,Other,Bread,Bakery,Cash,3.57,1,2025-01-29
+1007,Other,Bread,Bakery,UPI,46.82,1,2025-02-19
+1031,Female,Eggs,Dairy,UPI,16.33,2,2025-02-18
+1011,Male,Eggs,Dairy,UPI,41.37,5,2025-01-05
+1038,Male,Bread,Bakery,Credit Card,4.15,4,2025-02-22
+1017,Female,Eggs,Dairy,Cash,27.03,3,2025-02-06
+1022,Male,Milk,Dairy,Cash,36.86,3,2025-01-01
+1015,Female,Coffee,Beverage,Credit Card,24.35,5,2025-01-28
+1021,Female,Sugar,Pantry,Net Banking,28.88,1,2025-01-19
+1008,Male,Eggs,Dairy,Net Banking,6.77,3,2025-02-24
+1041,Other,Sugar,Pantry,Net Banking,38.63,4,2025-02-14
+1036,Female,Eggs,Dairy,Net Banking,23.23,4,2025-02-16
+1002,Other,Milk,Dairy,Cash,35.02,4,2025-01-18
+1042,Other,Sugar,Pantry,UPI,45.02,2,2025-01-23
+1028,Other,Sugar,Pantry,Net Banking,44.58,5,2025-01-21
+1037,Male,Milk,Dairy,Net Banking,21.8,3,2025-02-14
+1008,Male,Coffee,Beverage,Net Banking,22.52,2,2025-02-03
+1028,Male,Cereal,Grains,Net Banking,20.97,3,2025-01-16
+1016,Other,Coffee,Beverage,UPI,14.86,2,2025-02-26
+1013,Male,Coffee,Beverage,UPI,42.5,4,2025-01-23
+1038,Male,Butter,Dairy,Net Banking,26.77,5,2025-02-17
+1027,Other,Bread,Bakery,UPI,25.18,4,2025-01-18
+1011,Female,Milk,Dairy,UPI,28.89,1,2025-01-21
+1014,Male,Milk,Dairy,Credit Card,20.4,2,2025-02-09
+1049,Other,Cereal,Grains,Cash,34.37,3,2025-02-24
+1021,Other,Cereal,Grains,Net Banking,37.35,4,2025-02-25
+1027,Male,Butter,Dairy,Net Banking,2.9,4,2025-01-30
+1011,Female,Eggs,Dairy,UPI,13.16,3,2025-01-04
+1002,Male,Bread,Bakery,Credit Card,38.2,4,2025-02-03
+1034,Male,Coffee,Beverage,UPI,19.98,3,2025-02-22
+1026,Male,Eggs,Dairy,Credit Card,23.94,3,2025-01-16
+1019,Female,Milk,Dairy,Net Banking,8.3,3,2025-01-02
+1012,Female,Eggs,Dairy,Net Banking,43.36,3,2025-01-15
+1045,Female,Cereal,Grains,UPI,10.69,2,2025-02-24
+1005,Other,Cereal,Grains,Net Banking,6.11,1,2025-03-01
+1041,Male,Cereal,Grains,Cash,49.21,3,2025-02-12
+1031,Female,Bread,Bakery,Cash,14.39,2,2025-01-04
+1041,Other,Cereal,Grains,Credit Card,7.81,2,2025-01-20
+1021,Male,Butter,Dairy,Cash,21.89,3,2025-01-24
+1016,Female,Butter,Dairy,Credit Card,44.17,5,2025-02-01
+1048,Female,Milk,Dairy,UPI,2.85,4,2025-03-01
+1019,Other,Bread,Bakery,Net Banking,47.17,4,2025-01-03
+1029,Other,Coffee,Beverage,Net Banking,30.82,2,2025-01-04
+1031,Other,Cereal,Grains,UPI,47.95,3,2025-02-07
+1046,Male,Eggs,Dairy,Cash,48.08,1,2025-01-11
+1002,Female,Butter,Dairy,Cash,2.78,4,2025-01-03
+1018,Male,Bread,Bakery,UPI,39.11,3,2025-02-20
+1045,Male,Eggs,Dairy,Net Banking,48.38,2,2025-02-11
+1016,Other,Sugar,Pantry,UPI,28.23,4,2025-01-23
+1032,Female,Milk,Dairy,Net Banking,24.53,3,2025-01-19
+1045,Male,Butter,Dairy,UPI,28.42,2,2025-02-01
+1007,Female,Sugar,Pantry,Cash,34.28,3,2025-01-01
+1050,Female,Milk,Dairy,Net Banking,44.13,3,2025-01-09
+1006,Female,Butter,Dairy,Cash,44.26,4,2025-02-28
+1040,Female,Cereal,Grains,Credit Card,34.31,2,2025-02-01
+1018,Other,Milk,Dairy,Credit Card,2.1,3,2025-02-25
+1004,Male,Sugar,Pantry,UPI,42.08,4,2025-02-18
+1047,Male,Bread,Bakery,Net Banking,6.64,4,2025-02-15
+1045,Male,Eggs,Dairy,Net Banking,33.07,5,2025-01-27
+1017,Male,Sugar,Pantry,Net Banking,31.14,3,2025-02-16
+1024,Other,Eggs,Dairy,Cash,7.34,5,2025-02-24
+1003,Female,Bread,Bakery,Net Banking,15.43,3,2025-01-13
+1035,Female,Milk,Dairy,Cash,8.06,3,2025-01-09
+1019,Other,Coffee,Beverage,Net Banking,30.6,5,2025-02-25
+1049,Male,Cereal,Grains,Credit Card,47.88,4,2025-01-10
+1035,Female,Cereal,Grains,UPI,44.12,1,2025-01-09
+1049,Male,Cereal,Grains,Cash,38.95,4,2025-02-03
+1020,Female,Butter,Dairy,UPI,48.61,2,2025-01-01
+1015,Male,Coffee,Beverage,Cash,44.86,2,2025-02-19
+1033,Male,Coffee,Beverage,Net Banking,25.6,1,2025-01-20
+1011,Female,Sugar,Pantry,Net Banking,30.7,3,2025-02-03
+1020,Female,Coffee,Beverage,Net Banking,16.05,5,2025-01-14
+1030,Other,Coffee,Beverage,UPI,38.78,5,2025-02-19
+1006,Male,Bread,Bakery,Net Banking,40.97,2,2025-02-07
+1023,Female,Eggs,Dairy,Net Banking,14.42,4,2025-01-21
+1046,Other,Eggs,Dairy,Credit Card,47.41,5,2025-02-18
+1030,Female,Cereal,Grains,Credit Card,15.07,1,2025-01-20
+1023,Male,Sugar,Pantry,Net Banking,38.46,4,2025-02-28
+1024,Male,Eggs,Dairy,Net Banking,18.09,5,2025-01-30
+1023,Other,Milk,Dairy,Credit Card,28.56,5,2025-02-05
+1025,Male,Sugar,Pantry,UPI,26.91,1,2025-01-26
+1042,Female,Eggs,Dairy,Cash,17.03,2,2025-01-01
+1003,Other,Milk,Dairy,Net Banking,28.72,3,2025-01-07
+1042,Male,Bread,Bakery,Credit Card,28.26,3,2025-02-14
+1025,Female,Coffee,Beverage,UPI,18.25,5,2025-01-04
+1033,Other,Bread,Bakery,Credit Card,24.17,3,2025-01-14
+1036,Female,Coffee,Beverage,Cash,47.22,3,2025-01-14
+1031,Male,Sugar,Pantry,UPI,30.98,1,2025-01-08
+1050,Female,Butter,Dairy,Cash,5.86,4,2025-01-08
+1011,Male,Milk,Dairy,Cash,9.14,4,2025-01-29
+1018,Male,Cereal,Grains,Credit Card,25.34,5,2025-02-09
+1042,Other,Sugar,Pantry,Credit Card,9.03,4,2025-01-19
+1038,Male,Bread,Bakery,UPI,42.97,1,2025-01-02
+1039,Male,Butter,Dairy,Credit Card,24.66,1,2025-01-20
+1020,Female,Milk,Dairy,Net Banking,22.92,4,2025-02-02
+1011,Male,Bread,Bakery,Credit Card,18.85,1,2025-02-10
+1046,Male,Butter,Dairy,UPI,33.97,2,2025-02-21
+1009,Male,Bread,Bakery,Credit Card,3.18,3,2025-01-30
+1014,Other,Sugar,Pantry,Cash,37.72,2,2025-01-31
